@@ -11,7 +11,7 @@ Aplicación web que analiza un texto en inglés y dice qué emoción domina: ale
 > **English:** Flask web app that detects the dominant emotion in a text with IBM Watson NLP.
 
 > [!NOTE]
-> Proyecto final de un curso de IBM Skills Network. La interfaz (`templates/` y `static/`) viene de la plantilla del curso; la lógica de `EmotionDetection/`, el servidor y las pruebas son el ejercicio.
+> Proyecto final de [Developing AI Applications with Python and Flask](https://www.coursera.org/account/accomplishments/verify/NAB9ZETWLED7), de IBM. La interfaz (`templates/` y `static/`) viene de la plantilla del curso; la lógica de `EmotionDetection/`, el servidor y las pruebas son el ejercicio.
 
 ## 🧭 Cómo funciona
 
